@@ -53,7 +53,10 @@ async function loadPosts() {
         tags: f.tags || [], author: f.author || '', publishDate: f.publishDate || e.sys.createdAt,
         updatedAt: e.sys.updatedAt, faq: Array.isArray(f.faq) ? f.faq : [], assets,
       };
-    }).filter((p) => p.title && p.slug);
+   }).filter((p) => p.title && p.slug)
+  .sort((a, b) =>
+    new Date(b.publishDate) - new Date(a.publishDate)
+  );
   }
   console.log('Contentful variables not set: building from blog-seed.json');
   const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'blog-seed.json'), 'utf8'));
