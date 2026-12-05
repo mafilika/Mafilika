@@ -1,0 +1,26 @@
+{
+  "contentTypes": [
+    {
+      "sys": { "id": "blogPost" },
+      "name": "Blog Post",
+      "displayField": "title",
+      "fields": [
+        { "id": "title", "name": "Title", "type": "Symbol", "required": true, "localized": false },
+        { "id": "slug", "name": "Slug", "type": "Symbol", "required": true, "localized": false,
+          "validations": [ { "unique": true }, { "regexp": { "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }, "message": "Lowercase letters, numbers and hyphens only" } ] },
+        { "id": "excerpt", "name": "Excerpt (1-2 sentence summary)", "type": "Text", "required": true, "localized": false },
+        { "id": "body", "name": "Body", "type": "RichText", "required": true, "localized": false },
+        { "id": "featuredImage", "name": "Featured Image", "type": "Link", "linkType": "Asset", "required": false, "localized": false },
+        { "id": "category", "name": "Category", "type": "Symbol", "required": true, "localized": false },
+        { "id": "tags", "name": "Tags", "type": "Array", "items": { "type": "Symbol" }, "required": false, "localized": false },
+        { "id": "author", "name": "Author name", "type": "Symbol", "required": false, "localized": false },
+        { "id": "publishDate", "name": "Publish Date", "type": "Date", "required": true, "localized": false },
+        { "id": "seoTitle", "name": "SEO Title (optional, max 60 chars)", "type": "Symbol", "required": false, "localized": false,
+          "validations": [ { "size": { "max": 70 } } ] },
+        { "id": "seoDescription", "name": "SEO Description (max 160 chars)", "type": "Text", "required": false, "localized": false,
+          "validations": [ { "size": { "max": 170 } } ] },
+        { "id": "faq", "name": "FAQ (JSON list)", "type": "Object", "required": false, "localized": false }
+      ]
+    }
+  ]
+}

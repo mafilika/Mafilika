@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.mafilikaholdings.ink/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.mafilikaholdings.ink/pricing.html</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.mafilikaholdings.ink/about.html</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.mafilikaholdings.ink/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.mafilikaholdings.ink/blog.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.mafilikaholdings.ink/blog/ai-search-optimisation-south-africa.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.mafilikaholdings.ink/blog/local-seo-south-african-small-business.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.mafilikaholdings.ink/blog/whatsapp-automation-south-african-business.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
 </urlset>

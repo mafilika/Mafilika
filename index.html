@@ -41,6 +41,7 @@
   "@graph": [
     {
       "@type": [
+        "Organization",
         "ProfessionalService",
         "LocalBusiness"
       ],
@@ -127,7 +128,27 @@
             }
           }
         ]
-      }
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -150,7 +171,10 @@
       "about": {
         "@id": "https://www.mafilikaholdings.ink/#organization"
       },
-      "inLanguage": "en-ZA"
+      "inLanguage": "en-ZA",
+      "breadcrumb": {
+        "@id": "https://www.mafilikaholdings.ink/#breadcrumb"
+      }
     },
     {
       "@type": "Service",
@@ -447,6 +471,77 @@
           }
         }
       ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.mafilikaholdings.ink/"
+        }
+      ],
+      "@id": "https://www.mafilikaholdings.ink/#breadcrumb"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.mafilikaholdings.ink/#services-list",
+      "name": "Mafilika Holdings & Innovation services",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-websites"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-ai-automation"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-seo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-social"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-leadgen"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://www.mafilikaholdings.ink/#service-ads"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://www.mafilikaholdings.ink/blog.html#blog",
+      "url": "https://www.mafilikaholdings.ink/blog.html",
+      "name": "Mafilika Holdings & Innovation Blog",
+      "publisher": {
+        "@id": "https://www.mafilikaholdings.ink/#organization"
+      },
+      "inLanguage": "en-ZA"
     }
   ]
 }
@@ -829,6 +924,24 @@
       <a href="#contact" class="btn btn-gold">Request a Free Strategy Session</a>
       <a href="https://wa.me/27717853990" target="_blank" rel="noopener" class="btn btn-outline-dark">Send a WhatsApp Message</a>
     </div>
+  </div>
+</section>
+
+<!-- ============ BLOG TEASER ============ -->
+<section class="blog-teaser" id="blog" style="padding:70px 0;background:#fff;color:#14182b">
+  <div class="wrap">
+    <div class="sec-head on-light reveal">
+      <span class="eyebrow">From the Blog</span>
+      <h2>Practical guides on AI, SEO and WhatsApp automation.</h2>
+    </div>
+    <ul style="list-style:none;padding:0;margin:0 auto;max-width:820px">
+<!-- BLOG_LIST_START -->
+      <li style="padding:14px 0;border-bottom:1px solid #e3e5ec"><a href="blog/ai-search-optimisation-south-africa.html" style="color:#14182b;font-weight:700;text-decoration:none">How to Get Your South African Business Recommended by ChatGPT and Gemini</a></li>
+      <li style="padding:14px 0;border-bottom:1px solid #e3e5ec"><a href="blog/local-seo-south-african-small-business.html" style="color:#14182b;font-weight:700;text-decoration:none">Local SEO for South African Small Businesses: A Practical Guide</a></li>
+      <li style="padding:14px 0;border-bottom:1px solid #e3e5ec"><a href="blog/whatsapp-automation-south-african-business.html" style="color:#14182b;font-weight:700;text-decoration:none">WhatsApp Automation for South African Businesses: What It Can Do</a></li>
+      <!-- BLOG_LIST_END -->
+    </ul>
+    <p style="text-align:center;margin-top:20px"><a href="blog.html" class="btn btn-gold">Read the Blog</a></p>
   </div>
 </section>
 

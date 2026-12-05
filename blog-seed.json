@@ -1,0 +1,495 @@
+{
+  "posts": [
+    {
+      "title": "How to Get Your South African Business Recommended by ChatGPT and Gemini",
+      "slug": "ai-search-optimisation-south-africa",
+      "excerpt": "A practical guide to AI search optimisation for South African businesses: structured data, clear answers, consistent business details and trusted mentions.",
+      "seoDescription": "A practical guide to AI search optimisation for South African businesses: structured data, clear answers, consistent business details and trusted mentions.",
+      "category": "AI & SEO",
+      "tags": [
+        "AI search optimisation",
+        "ChatGPT",
+        "Gemini",
+        "South Africa",
+        "structured data",
+        "llms.txt"
+      ],
+      "author": "",
+      "publishDate": "2026-12-05",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "More South Africans now ask ChatGPT, Gemini and other AI tools for business recommendations instead of scrolling through search results. AI search optimisation is the work of making your business easy for those tools to find, understand and cite. Nobody can guarantee a recommendation, but these steps improve your chances.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "1. Add structured data (schema) to your website",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Schema markup is code that tells machines exactly who you are and what you offer. At minimum, add LocalBusiness or Organization schema, Service schema for each service, and FAQPage schema for your common questions. The schema must match what visitors can actually read on the page.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "2. Answer real customer questions in plain language",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "AI tools look for clear, direct answers. Write short question-and-answer sections such as how much a service costs, how long it takes and which areas you serve. Keep each answer self-contained so it can be quoted on its own.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "3. Keep your business details identical everywhere",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Use the same name, address, phone number and service descriptions on your website, Google Business Profile, Facebook and directories. Inconsistent details make it harder for AI tools to trust you.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "4. Build trusted mentions and real reviews",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "AI tools weigh what other websites say about you. Ask happy clients for Google reviews, list your business in reputable South African directories and publish helpful articles that other sites may reference.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "5. Make your site easy for crawlers",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Allow AI crawlers in robots.txt, publish an XML sitemap and add an llms.txt file that summarises your business and key pages. Fast, mobile-friendly pages also help.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "Can anyone guarantee that ChatGPT will recommend my business?",
+          "answer": "No. AI tools decide for themselves what to recommend. Good structured data, clear answers, consistent details and real reviews improve how often and how accurately your business is surfaced."
+        },
+        {
+          "question": "Is AI search optimisation different from SEO?",
+          "answer": "They overlap. Traditional SEO focuses on ranking in search results, while AI search optimisation also focuses on making your content easy for AI tools to understand and quote."
+        }
+      ]
+    },
+    {
+      "title": "Local SEO for South African Small Businesses: A Practical Guide",
+      "slug": "local-seo-south-african-small-business",
+      "excerpt": "How South African small businesses can appear in local Google searches: Google Business Profile, service-area pages, reviews and consistent listings.",
+      "seoDescription": "How South African small businesses can appear in local Google searches: Google Business Profile, service-area pages, reviews and consistent listings.",
+      "category": "AI & SEO",
+      "tags": [
+        "local SEO South Africa",
+        "Google Business Profile",
+        "small business SEO",
+        "near me searches"
+      ],
+      "author": "",
+      "publishDate": "2026-12-05",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "When someone searches for a builder, security company or restaurant near them, Google shows a short list of local businesses first. Local SEO is how you earn a place on that list. Here is where South African small businesses should start.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Claim and complete your Google Business Profile",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Add your exact business name, address or service areas, phone number, opening hours, categories, photos and a short description. Complete profiles are easier for Google to match to searches.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Create a page for each service and area",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Instead of one page that covers everything, build separate pages such as plumbing in Pretoria or tiling in Centurion. Each page should describe the service, the area and how to get a quote.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Collect genuine reviews",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Ask satisfied customers to leave a Google review after a job is completed, and reply to every review. Never buy or fake reviews, as this can get your profile penalised.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Keep your listings consistent",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Use the same name, address and phone number on your website, social pages and local directories. Small differences confuse search engines.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Make your website fast and mobile-friendly",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Most local searches happen on phones. A quick, easy-to-use site with a visible call or WhatsApp button turns searchers into enquiries.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "How long does local SEO take to work?",
+          "answer": "Local improvements are often visible within a few months, but timelines depend on your industry, competition and how complete your online presence is."
+        },
+        {
+          "question": "Do I need a website if I have a Google Business Profile?",
+          "answer": "A website strengthens your profile, gives you space to explain services and areas, and gives AI tools and search engines more to understand about your business."
+        }
+      ]
+    },
+    {
+      "title": "WhatsApp Automation for South African Businesses: What It Can Do",
+      "slug": "whatsapp-automation-south-african-business",
+      "excerpt": "How WhatsApp automation helps South African businesses answer enquiries, send quotes, book appointments and follow up with customers automatically.",
+      "seoDescription": "How WhatsApp automation helps South African businesses answer enquiries, send quotes, book appointments and follow up with customers automatically.",
+      "category": "Automation",
+      "tags": [
+        "WhatsApp automation South Africa",
+        "WhatsApp Business",
+        "AI chatbot",
+        "appointment booking"
+      ],
+      "author": "",
+      "publishDate": "2026-12-05",
+      "body": {
+        "nodeType": "document",
+        "data": {},
+        "content": [
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "WhatsApp is the main way many South African customers prefer to contact a business. Automation lets you respond instantly, even after hours, while your team focuses on the work that needs a person.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Instant replies to common questions",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "An automated assistant can answer questions about services, prices, opening hours and service areas immediately, so enquiries are not lost while you are busy.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Quote requests and lead qualification",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Automation can ask the customer a few questions, such as what they need and where, and pass a complete enquiry to your team ready for a quote.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Bookings and reminders",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Connect WhatsApp to your calendar so customers can book appointments or tables, and send reminders that reduce no-shows.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Follow-ups and broadcasts",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Send follow-up messages after a quote or visit, and share specials or updates with customers who have agreed to hear from you.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "heading-2",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Use the official WhatsApp Business tools",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          },
+          {
+            "nodeType": "paragraph",
+            "data": {},
+            "content": [
+              {
+                "nodeType": "text",
+                "value": "Use official WhatsApp Business integrations, get customer consent before sending broadcasts and always offer a way to reach a human.",
+                "marks": [],
+                "data": {}
+              }
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "Can WhatsApp automation replace my receptionist?",
+          "answer": "Not entirely. It handles repetitive enquiries and bookings so your team can focus on higher-value conversations."
+        },
+        {
+          "question": "Is WhatsApp automation allowed?",
+          "answer": "Yes, when you use official WhatsApp Business integrations and follow consent rules for messages you send to customers."
+        }
+      ]
+    }
+  ]
+}
