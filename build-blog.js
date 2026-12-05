@@ -1,21 +1,5 @@
 #!/usr/bin/env node
-/**
- * Mafilika Holdings & Innovation: Contentful -> static blog generator
- *
- * Pulls published "blogPost" entries from Contentful and writes real HTML pages
- * (so Google and AI crawlers can read them without running JavaScript):
- *   blog.html, blog/<slug>.html, sitemap.xml, feed.xml, llms.txt
- * and refreshes the "From the Blog" list inside index.html.
- *
- * The header, footer, WhatsApp button and CTA are copied from index.html,
- * so blog pages always match the rest of the site.
- *
- * Env vars:
- *   CONTENTFUL_SPACE_ID, CONTENTFUL_DELIVERY_TOKEN   (required for live mode)
- *   CONTENTFUL_ENVIRONMENT (default "master"), CONTENTFUL_CONTENT_TYPE (default "blogPost")
- *   SITE_URL (default https://www.mafilikaholdings.ink), OUT_DIR (default this folder)
- * Without the Contentful vars it builds from blog-seed.json.
- */
+
 const fs = require('fs');
 const path = require('path');
 
@@ -44,7 +28,7 @@ const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').repla
 /* ---------------- 1. Load posts ---------------- */
 async function loadPosts() {
   if (SPACE && TOKEN) {
-    const url = `https://cdn.contentful.com/spaces/${SPACE}/environments/${ENV}/entries?content_type=${CTYPE}&include=3&order=-fields.publishDate&limit=1000&access_token=${TOKEN}`;
+    const url = `https://cdn.contentful.com/spaces/${SPACE}/environments/${ENV}/entries?content_type=${CTYPE}&include=3&limit=1000&access_token=${TOKEN}`;
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Contentful error ${res.status}: ${await res.text()}`);
     const data = await res.json();
