@@ -31,18 +31,57 @@ async function loadPosts() {
     const url = `https://cdn.contentful.com/spaces/${SPACE}/environments/${ENV}/entries?content_type=${CTYPE}&include=3&limit=1000&access_token=${TOKEN}`;
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Contentful error ${res.status}: ${await res.text()}`);
-    const data = await res.json();
-    const assets = {};
-    for (const a of (data.includes && data.includes.Asset) || []) {
-      const f = a.fields.file || {};
-      assets[a.sys.id] = {
-        url: f.url ? (f.url.startsWith('//') ? 'https:' + f.url : f.url) : '',
-        title: a.fields.title || '',
-        description: a.fields.description || '',
-        width: f.details && f.details.image && f.details.image.width,
-        height: f.details && f.details.image && f.details.image.height,
-      };
-    }
+    
+const data = await res.json();
+
+console.log('========== CONTENTFUL DIAGNOSTICS ==========');
+
+if (data.items.length > 0) {
+  const entry = data.items[0];
+
+  console.log('BLOG TITLE:', entry.fields.title);
+
+  console.log(
+    'AVAILABLE FIELD IDs:',
+    Object.keys(entry.fields)
+  );
+
+  console.log(
+    'BODY FIELD TYPE:',
+    typeof entry.fields.body
+  );
+
+  console.log(
+    'BODY NODE TYPE:',
+    entry.fields.body?.nodeType
+  );
+
+  console.log(
+    'BODY CONTENT COUNT:',
+    entry.fields.body?.content?.length
+  );
+
+  console.log(
+    'BODY SAMPLE:',
+    JSON.stringify(entry.fields.body).slice(0, 500)
+  );
+}
+
+console.log('============================================');
+
+const assets = {};
+
+for (const a of (data.includes && data.includes.Asset) || []) {
+  const f = a.fields.file || {};
+  assets[a.sys.id] = {
+    url: f.url ? (f.url.startsWith('//') ? 'https:' + f.url : f.url) : '',
+    title: a.fields.title || '',
+    description: a.fields.description || '',
+    width: f.details && f.details.image && f.details.image.width,
+    height: f.details && f.details.image && f.details.image.height,
+  };
+  }
+    
     console.log(`Contentful: ${data.items.length} published post(s)`);
     return data.items.map((e) => {
       const f = e.fields;
