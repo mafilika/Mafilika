@@ -86,22 +86,30 @@ for (const a of (data.includes && data.includes.Asset) || []) {
     return data.items.map((e) => {
       const f = e.fields;
       const img = f.featuredImage && f.featuredImage.sys ? assets[f.featuredImage.sys.id] : null;
-      return {
-        title: f.title, slug: f.slug || slugify(f.title), excerpt: f.excerpt || '', seoTitle: f.seoTitle || '',
-        seoDescription: f.seoDescription || '', body: f.body, image: img, category: f.category || 'Insights',
-        tags: f.tags || [], author: f.author || '', publishDate: f.publishDate || e.sys.createdAt,
-        updatedAt: e.sys.updatedAt, faq: Array.isArray(f.faq) ? f.faq : [], assets,
-      };
-   }).filter((p) => p.title && p.slug)
-  .sort((a, b) =>
-    new Date(b.publishDate) - new Date(a.publishDate)
-  );
-  }
-  console.log('Contentful variables not set: building from blog-seed.json');
-  const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'blog-seed.json'), 'utf8'));
-  return seed.posts.map((p) => ({ ...p, image: null, updatedAt: p.publishDate, assets: {} }))
-    .sort((a, b) => new Date(b.publishDate) - new Date(a.publishDate));
-}
+      
+return {
+  title: f.title,
+  slug: f.slug || slugify(f.title),
+
+  excerpt: f.excerpt || '',
+  seoTitle: f.seoTitle || '',
+  seoDescription: f.seoDescription || '',
+
+  // Correct Contentful Rich Text field
+  body: f.content || null,
+
+  image: img,
+  category: f.category || 'Insights',
+  tags: f.tags || [],
+  author: f.author || '',
+
+  // Correct publication date field
+  publishDate: f.publishedDate || e.sys.createdAt,
+
+  updatedAt: e.sys.updatedAt,
+  faq: Array.isArray(f.faq) ? f.faq : [],
+  assets,
+};
 
 /* ---------------- 2. Rich text -> HTML ---------------- */
 function renderRichText(doc, assets) {
