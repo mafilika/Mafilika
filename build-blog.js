@@ -26,90 +26,103 @@ const niceDate = (d) => new Date(d).toLocaleDateString('en-ZA', { day: 'numeric'
 const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 /* ---------------- 1. Load posts ---------------- */
+
+
+/* ---------------- 1. Load posts ---------------- */
+
 async function loadPosts() {
-  if (SPACE && TOKEN) {
-    const url = `https://cdn.contentful.com/spaces/${SPACE}/environments/${ENV}/entries?content_type=${CTYPE}&include=3&limit=1000&access_token=${TOKEN}`;
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`Contentful error ${res.status}: ${await res.text()}`);
-    
-const data = await res.json();
-
-console.log('========== CONTENTFUL DIAGNOSTICS ==========');
-
-if (data.items.length > 0) {
-  const entry = data.items[0];
-
-  console.log('BLOG TITLE:', entry.fields.title);
-
-  console.log(
-    'AVAILABLE FIELD IDs:',
-    Object.keys(entry.fields)
-  );
-
-  console.log(
-    'BODY FIELD TYPE:',
-    typeof entry.fields.body
-  );
-
-  console.log(
-    'BODY NODE TYPE:',
-    entry.fields.body?.nodeType
-  );
-
-  console.log(
-    'BODY CONTENT COUNT:',
-    entry.fields.body?.content?.length
-  );
-
-  console.log(
-    'BODY SAMPLE:',
-    JSON.stringify(entry.fields.body).slice(0, 500)
-  );
-}
-
-console.log('============================================');
-
-const assets = {};
-
-for (const a of (data.includes && data.includes.Asset) || []) {
-  const f = a.fields.file || {};
-  assets[a.sys.id] = {
-    url: f.url ? (f.url.startsWith('//') ? 'https:' + f.url : f.url) : '',
-    title: a.fields.title || '',
-    description: a.fields.description || '',
-    width: f.details && f.details.image && f.details.image.width,
-    height: f.details && f.details.image && f.details.image.height,
-  };
+  if (!SPACE || !TOKEN) {
+    throw new Error(
+      'Missing CONTENTFUL_SPACE_ID or CONTENTFUL_DELIVERY_TOKEN in Netlify environment variables.'
+    );
   }
-    
-    console.log(`Contentful: ${data.items.length} published post(s)`);
-    return data.items.map((e) => {
-      const f = e.fields;
-      const img = f.featuredImage && f.featuredImage.sys ? assets[f.featuredImage.sys.id] : null;
-      
-return {
-  title: f.title,
-  slug: f.slug || slugify(f.title),
 
-  excerpt: f.excerpt || '',
-  seoTitle: f.seoTitle || '',
-  seoDescription: f.seoDescription || '',
+  const url =
+    `https://cdn.contentful.com/spaces/${SPACE}/environments/${ENV}/entries` +
+    `?content_type=${CTYPE}&include=3&limit=1000&access_token=${TOKEN}`;
 
-  // Correct Contentful Rich Text field
-  body: f.content || null,
+  const res = await fetch(url);
 
-  image: img,
-  category: f.category || 'Insights',
-  tags: f.tags || [],
-  author: f.author || '',
+  if (!res.ok) {
+    throw new Error(
+      `Contentful error ${res.status}: ${await res.text()}`
+    );
+  }
 
-  // Correct publication date field
-  publishDate: f.publishedDate || e.sys.createdAt,
+  const data = await res.json();
 
-  updatedAt: e.sys.updatedAt,
-  faq: Array.isArray(f.faq) ? f.faq : [],
-  assets,
-};
+  console.log('========== CONTENTFUL DIAGNOSTICS ==========');
+  console.log(`Posts found: ${data.items.length}`);
+
+  const assets = {};
+
+  for (const a of (data.includes?.Asset || [])) {
+    const f = a.fields.file || {};
+
+    assets[a.sys.id] = {
+      url: f.url
+        ? (f.url.startsWith('//') ? 'https:' + f.url : f.url)
+        : '',
+      title: a.fields.title || '',
+      description: a.fields.description || '',
+      width: f.details?.image?.width || null,
+      height: f.details?.image?.height || null
+    };
+  }
+
+  console.log('Available assets:', Object.keys(assets).length);
+
+  const posts = data.items.map((e) => {
+    const f = e.fields || {};
+
+    console.log('BLOG TITLE:', f.title);
+    console.log('AVAILABLE FIELD IDs:', Object.keys(f));
+
+    if (!f.content) {
+      console.warn(
+        `WARNING: Post "${f.title}" has no content field.`
+      );
+    }
+
+    const img =
+      f.featuredImage?.sys?.id
+        ? assets[f.featuredImage.sys.id] || null
+        : null;
+
+    return {
+      title: f.title || 'Untitled Article',
+
+      slug: f.slug || slugify(f.title || 'untitled-article'),
+
+      excerpt: f.excerpt || '',
+      seoTitle: f.seoTitle || '',
+      seoDescription: f.seoDescription || '',
+
+      // Contentful Rich Text field
+      body: f.content || null,
+
+      image: img,
+
+      category: f.category || 'Insights',
+      tags: f.tags || [],
+      author: f.author || '',
+
+      publishDate: f.publishedDate || e.sys.createdAt,
+
+      updatedAt: e.sys.updatedAt,
+
+      faq: Array.isArray(f.faq) ? f.faq : [],
+
+      assets: assets
+    };
+  });
+
+  console.log(`Contentful: ${posts.length} published post(s)`);
+  console.log('============================================');
+
+  return posts;
+  }
+  
 
 /* ---------------- 2. Rich text -> HTML ---------------- */
 function renderRichText(doc, assets) {
