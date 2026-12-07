@@ -421,3 +421,5 @@ ${posts.map((p) => `- [${p.title}](${postUrl(p)}): ${(p.excerpt || p.seoDescript
   }
   console.log(`Built ${posts.length} post(s), blog.html, sitemap.xml, feed.xml, llms.txt`);
 })().catch((e) => { console.error(e); process.exit(1); });
+    }
+                          
